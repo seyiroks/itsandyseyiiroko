@@ -20,7 +20,7 @@
 - 🎥 Currently a **Videographer & Photographer** at *Seven and Seven Studio*.  
 - 💻 Transitioning into **Frontend Development**, bringing my creativity into tech.  
 - 🌍 Portfolio: [andy-iroko (Google Sites)](https://sites.google.com/view/andy-iroko/home)  
-- 📫 Reach me at: **andy.email@example.com**  
+- 📫 Reach me at: **andy.iroko.si@gmail.com**  
 
 ---
 
@@ -49,15 +49,6 @@ A collection of small but innovative apps from my **ALX learning journey**—foc
 
 ---
 
-## 📊 GitHub Stats  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=radical" alt="GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=radical" alt="Top Languages" height="160" />
-</p>
-
----
-
 ## ✨ Fun Facts  
 - ⚡ I see **code as creativity made logical**.  
 - 🎶 Outside coding, I run **Great Seyi Studios**, producing music & soundscapes.  
@@ -68,17 +59,17 @@ A collection of small but innovative apps from my **ALX learning journey**—foc
 
 ## 🤝 Let’s Connect  
 <p align="center">
-  <a href="https://linkedin.com/in/your-linkedin" target="_blank">
+  <a href="https://www.linkedin.com/in/andy-seyi-iroko-157b659a/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" />
   </a>
-  <a href="https://twitter.com/your-twitter" target="_blank">
+  <a href="[https://twitter.com/your-twitter](https://x.com/greatseyibeats)" target="_blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white&style=for-the-badge" />
   </a>
-  <a href="mailto:andy.email@example.com">
+  <a href="mailto:andy.iroko.si@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
   </a>
 </p>
 
 ---
 
-⭐️ From [Andy](https://github.com/your-username)
+⭐️ From [Andy][(https://github.com/your-username)](https://github.com/seyiroks)
